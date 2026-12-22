@@ -32,9 +32,9 @@ export function ResumeDialog({ triggerClassName = "button-primary", triggerLabel
             <h3>Francis Cejas</h3>
             <p>
               0966-043-5766<br />
-              francisn.cejas@gmail.com<br />
-              linkedin.com/francis-nelson-cejas<br />
-              github.com/fransheeshco
+              <a href="mailto:francisn.cejas@gmail.com">francisn.cejas@gmail.com</a><br />
+              <a href="https://www.linkedin.com/in/francis-nelson-cejas" target="_blank" rel="noreferrer">linkedin.com/in/francis-nelson-cejas</a><br />
+              <a href="https://github.com/fransheeshco" target="_blank" rel="noreferrer">github.com/fransheeshco</a>
             </p>
           </header>
 
