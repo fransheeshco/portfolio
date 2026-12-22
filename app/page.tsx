@@ -34,6 +34,37 @@ const navigation = [
 
 const projects: SystemProject[] = [
   {
+    id: "eurominenet",
+    title: "EuroMineNet Björkdal Pilot",
+    tagline: "Satellite image segmentation for detecting surface-mine expansion.",
+    category: "Geospatial machine learning",
+    metric: "64.93%",
+    metricLabel: "Siamese macro F1 at Björkdal",
+    stack: ["Python", "PyTorch", "Rasterio", "Sentinel-2", "Sentinel-1"],
+    summary: "A CSC173 research project that uses the EuroMineNet dataset to map newly mined areas. It compares two ResNet-18 U-Nets on 17 held-out year pairs from Sweden’s Björkdal Gold Mine and tests how well they generalize to five unseen mines.",
+    bottleneck: "Seasonal variation can resemble mine expansion, and models trained at familiar sites may miss changes at new mines.",
+    solution: "Aligned annual imagery and footprint labels to derive pixel-level expansion masks. Compared early fusion with a shared-weight Siamese encoder across three matched seeds and built a browser demo to inspect their predictions side by side.",
+    tradeoffs: "The Siamese model improved Björkdal macro F1 by 3.58 percentage points while using more GPU memory. On unseen mines, adding radar yielded the best expansion F1 at 17.72%, with a 0.21% false-alarm rate on stable ground.",
+    flow: ["Annual satellite images", "Aligned raster pairs", "U-Net inference", "Expansion masks", "Browser comparison"],
+    group: "data",
+    timeframe: "Dec 2026",
+    stats: [
+      { label: "Björkdal Siamese macro F1", value: "64.93%" },
+      { label: "Björkdal early-fusion macro F1", value: "61.35%" },
+      { label: "Best expansion F1 on unseen mines", value: "17.72%" },
+    ],
+    href: "https://github.com/fransheeshco/csc173-1s-2026-cejas/tree/main/final-project",
+    reportHref: "https://fransheeshco.github.io/csc173-1s-2026-cejas/final-project/",
+    image: "/eurominenet-demo.webp",
+    imageAlt: "Browser demo comparing Siamese and early-fusion expansion predictions over the same satellite image",
+    imageCredit: {
+      source: "EuroMineNet (Yu et al., 2026)",
+      href: "https://doi.org/10.14278/rodare.4656",
+      license: "CC BY 4.0",
+      licenseHref: "https://creativecommons.org/licenses/by/4.0/",
+    },
+  },
+  {
     id: "lob-side",
     title: "Lob Side Booking",
     tagline: "A transaction-safe court booking and payment platform.",

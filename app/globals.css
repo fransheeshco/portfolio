@@ -140,7 +140,10 @@ a { color: inherit; text-decoration: none; }
 .architecture-flow b { padding: .55rem .65rem; border: 1px solid var(--line); border-radius: .35rem; background: var(--surface); font: 500 .58rem/1 var(--font-mono); }
 .architecture-flow i { color: var(--faint); font-style: normal; }
 .modal-stack { padding: 1rem 0; color: var(--faint); font: .6rem/1.5 var(--font-mono); }
+.project-links { display: flex; flex-wrap: wrap; gap: .65rem 1rem; }
 .repo-link { display: inline-flex; align-items: center; gap: .4rem; font-size: .7rem; font-weight: 650; }
+.project-image-credit { margin: .85rem 0 0; color: var(--muted); font-size: .65rem; line-height: 1.5; }
+.project-image-credit a { text-decoration: underline; }
 
 .resume-document { width: min(100% - 2rem,50rem); margin: 1rem auto 2rem; padding: clamp(2rem,5vw,4rem); background: #fff; color: #18181b; box-shadow: 0 10px 40px rgba(0,0,0,.2); }
 .resume-document > header { display: grid; grid-template-columns: minmax(12rem,.8fr) minmax(20rem,1.2fr); align-items: end; gap: 2rem; padding-bottom: 1.25rem; border-bottom: 2px solid #18181b; }
